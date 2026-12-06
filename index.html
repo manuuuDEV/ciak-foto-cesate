@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ciak Foto — Studio Fotografico &amp; Laboratorio Stampa a Cesate (MI)</title>
+  <meta name="description" content="Ciak Foto di Claudio Sirna a Cesate (Via Carlo Romanò 46): sviluppo e stampa foto digitali, Punto Ritiro PhotoSì, fototessere certificate CIE e passaporto, ritratti in studio, restauro foto d'epoca, tele e cornici su misura." />
+  <meta name="theme-color" content="#141311" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:title" content="Ciak Foto — Laboratorio Fotografico a Cesate (MI)" />
+  <meta property="og:description" content="Stampa foto professionale, Punto Ritiro PhotoSì, fototessere immediate, restauro foto antiche, ritratti, tele e cornici su misura a Cesate." />
+  <meta property="og:image" content="assets/hero_studio.jpg" />
+
+  <!-- Custom Inline Aperture Favicon (zero 404) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141311'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23f8bc60' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23f8bc60'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Local Business Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PhotographyBusiness",
+    "name": "Ciak Foto di Claudio Sirna",
+    "description": "Laboratorio fotografico e studio a Cesate: sviluppo e stampa foto, Punto Ritiro PhotoSì, fototessere certificate, ritratti, fotoritocco e restauro foto d'epoca, tele, poster e cornici.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Carlo Romanò 46",
+      "addressLocality": "Cesate",
+      "addressRegion": "MI",
+      "postalCode": "20031",
+      "addressCountry": "IT"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 45.5950958,
+      "longitude": 9.0777649
+    },
+    "telephone": "+39029941574",
+    "email": "info@ciakfoto.com",
+    "sameAs": [
+      "https://www.facebook.com/people/Ciak-Foto/100063678765677/"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Monday",
+        "opens": "15:00",
+        "closes": "19:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "12:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "15:00",
+        "closes": "19:30"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Filmstrip Scroll Progress Bar -->
+  <div class="scroll-meter" aria-hidden="true">
+    <div class="scroll-meter__fill" id="scroll-progress"></div>
+  </div>
+
+  <!-- Top Sticky Glass Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="brand-cluster">
+        <a href="#top" class="brand-mark" aria-label="Ciak Foto - Torna in cima">
+          <span class="aperture-badge" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="16" cy="16" r="12" />
+              <path d="M16 4l4 10M26.4 10l-9.2 4.5M26.4 22l-8-7.5M16 28l-4-10M5.6 22l9.2-4.5M5.6 10l8 7.5" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Ciak Foto</span>
+            <span class="brand-sub">CESATE · MI</span>
+          </span>
+        </a>
+
+        <div class="live-status" id="live-status" aria-live="polite">
+          <span class="live-dot" id="live-dot" aria-hidden="true"></span>
+          <span id="live-status-text">Verifica orari...</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Navigazione principale">
+        <a href="#servizi">Servizi</a>
+        <a href="#restauro">Restauro</a>
+        <a href="#preventivo">Preventivo</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+39029941574" class="header-phone" aria-label="Chiama il numero fisso 02 9941574">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>02 9941574</span>
+        </a>
+        <a href="https://wa.me/393887928487" target="_blank" rel="noopener" class="btn btn-primary btn-sm header-wa">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Apri menu di navigazione">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container drawer-inner">
+        <a href="#servizi" class="drawer-link">I Nostri Servizi</a>
+        <a href="#restauro" class="drawer-link">Restauro Foto d'Epoca</a>
+        <a href="#preventivo" class="drawer-link">Preventivo Rapido</a>
+        <a href="#galleria" class="drawer-link">Galleria del Laboratorio</a>
+        <a href="#contatti" class="drawer-link">Orari &amp; Dove Siamo</a>
+        <div class="drawer-cta">
+          <a href="tel:+39029941574" class="btn btn-outline">Chiama 02 9941574</a>
+          <a href="https://wa.me/393887928487" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp Diretto</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Cinematic Editorial Hero -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill js-hero-reveal">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>LABORATORIO A CESATE · VIA CARLO ROMANÒ 46</span>
+          </div>
+
+          <h1 class="hero-title js-hero-reveal">
+            I tuoi ricordi <span class="title-italic">stampati</span> per durare.
+          </h1>
+
+          <p class="hero-subtitle js-hero-reveal">
+            Da <strong>Ciak Foto</strong> a Cesate uniamo la cura artigianale della camera oscura ai servizi digitali rapidi:
+            <strong>sviluppo e stampa foto</strong>, <strong>Punto Ritiro PhotoSì</strong>,
+            <strong>fototessere certificate</strong> pronte subito, ritratti, cornici su misura e
+            <strong>restauro di fotografie antiche</strong>.
+          </p>
+
+          <div class="hero-cta-group js-hero-reveal">
+            <a href="https://wa.me/393887928487" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              <span>Scrivi su WhatsApp</span>
+            </a>
+            <a href="#preventivo" class="btn btn-outline btn-lg">
+              <span>Preventivo rapido</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <ul class="trust-strip js-hero-reveal" aria-label="Punti di forza del laboratorio">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>Punto Ritiro PhotoSì</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h3M15 12h3M7 16h10"/></svg>
+              <span>Fototessere CIE / Passaporto</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              <span>Restauro &amp; Cornici su misura</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Optical Viewfinder Photo Frame -->
+        <div class="hero-media js-hero-media">
+          <div class="viewfinder-card" id="hero-viewfinder">
+            <span class="vf-bracket vf-tl" aria-hidden="true"></span>
+            <span class="vf-bracket vf-tr" aria-hidden="true"></span>
+            <span class="vf-bracket vf-bl" aria-hidden="true"></span>
+            <span class="vf-bracket vf-br" aria-hidden="true"></span>
+
+            <div class="vf-reticle" aria-hidden="true">
+              <span></span>
+            </div>
+
+            <div class="vf-photo-wrap">
+              <img
+                src="assets/hero_studio.jpg"
+                alt="Banco di lavoro del laboratorio fotografico Ciak Foto con macchine analogiche e stampe incorniciate"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+              />
+              <div class="vf-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="vf-hud">
+              <span>CIAK FOTO · STUDIO</span>
+              <span>f/2.8 · 1/125s · ISO 100</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Cotton-Paper Contrast Band: 6 Services Bento Grid -->
+    <section class="paper-band" id="servizi">
+      <div class="container">
+        <div class="section-head section-head--paper">
+          <div>
+            <span class="section-kicker section-kicker--dark">01 / LABORATORIO &amp; SALA POSA</span>
+            <h2 class="section-title section-title--dark">I Nostri Servizi</h2>
+          </div>
+
+          <div class="filter-bar" id="service-filters" role="tablist" aria-label="Filtra i servizi per categoria">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Tutti</button>
+            <button type="button" class="filter-pill" data-filter="stampa" role="tab" aria-selected="false">Stampa &amp; PhotoSì</button>
+            <button type="button" class="filter-pill" data-filter="studio" role="tab" aria-selected="false">Studio &amp; Documenti</button>
+            <button type="button" class="filter-pill" data-filter="restauro" role="tab" aria-selected="false">Restauro &amp; Cornici</button>
+          </div>
+        </div>
+
+        <div class="bento-grid" id="services-grid">
+          <!-- Service 1 -->
+          <article class="bento-card bento-card--wide" data-category="stampa">
+            <div class="bento-media">
+              <img src="assets/stampa_fineart.jpg" alt="Stampe fotografiche lucide e su carta fine-art controllate con lente di ingrandimento" loading="lazy" width="1200" height="896" />
+              <span class="bento-tag">PUNTO RITIRO PHOTOSÌ</span>
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">01 · SVILUPPO &amp; STAMPA</span>
+                <h3>Stampa Foto Digitali &amp; Ritiro PhotoSì</h3>
+                <p>
+                  Stampa rapida su carta fotografica professionale lucida o opaca direttamente da smartphone, WhatsApp o chiavetta USB. Punto ufficiale <strong>PhotoSì</strong> per ritirare in negozio i tuoi ordini comodamente a Cesate.
+                </p>
+              </div>
+              <div class="bento-foot">
+                <span>Formati standard &amp; grandi</span>
+                <button type="button" class="text-action" data-select-service="Stampa Foto / PhotoSì">Richiedi questo servizio →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="bento-card" data-category="studio">
+            <div class="bento-body bento-body--full">
+              <div>
+                <div class="bento-top-row">
+                  <span class="bento-index">02 · DOCUMENTI ICAO</span>
+                  <span class="bento-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2.2"/><path d="M5.5 17c.8-2 2.2-3 3.5-3s2.7 1 3.5 3M15 9h3.5M15 13h3.5"/></svg>
+                  </span>
+                </div>
+                <h3>Fototessere Certificate (CIE, Passaporto, Patente)</h3>
+                <p>
+                  Scatto in studio con illuminazione corretta e controllo conformità biometrica per Carta d'Identità Elettronica, Passaporto, Patente e Visti, con consegna immediata.
+                </p>
+              </div>
+              <div class="bento-foot">
+                <span>Pronte in pochi minuti</span>
+                <button type="button" class="text-action" data-select-service="Fototessera Certificata">Prenota o chiedi →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="bento-card" data-category="studio">
+            <div class="bento-media bento-media--portrait">
+              <img src="assets/ritratti_studio.jpg" alt="Ritratto fotografico in studio con luce controllata" loading="lazy" width="1000" height="1260" />
+              <span class="bento-tag">SALA POSA</span>
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">03 · SERVIZI FOTOGRAFICI</span>
+                <h3>Ritratti, Famiglia &amp; Cerimonie</h3>
+                <p>
+                  Servizi fotografici in sala posa o su appuntamento per ritratti singoli, famiglie, eventi e ricorrenze con post-produzione curata in laboratorio.
+                </p>
+              </div>
+              <div class="bento-foot">
+                <span>In studio o su appuntamento</span>
+                <button type="button" class="text-action" data-select-service="Ritratto & Servizi Fotografici">Richiedi disponibilità →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="bento-card" data-category="restauro">
+            <div class="bento-body bento-body--full">
+              <div>
+                <div class="bento-top-row">
+                  <span class="bento-index">04 · RECUPERO MEMORIE</span>
+                  <span class="bento-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3M12 18v3M4.2 6.2l2.1 2.1M17.7 19.7l2.1 2.1M3 12h3M18 12h3M4.2 17.8l2.1-2.1M17.7 4.3l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg>
+                  </span>
+                </div>
+                <h3>Fotoritocco &amp; Restauro Foto d'Epoca</h3>
+                <p>
+                  Digitalizzazione ad alta definizione e restauro certosino di fotografie antiche rovinate da pieghe, graffi, macchie di umidità o ingiallimento, pronte da ristampare.
+                </p>
+              </div>
+              <div class="bento-foot">
+                <a href="#restauro" class="text-link">Prova il confronto Prima/Dopo ↓</a>
+                <button type="button" class="text-action" data-select-service="Fotoritocco & Restauro Foto d'Epoca">Valuta foto →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="bento-card" data-category="restauro">
+            <div class="bento-media">
+              <img src="assets/cornici_tele.jpg" alt="Banco di lavoro per cornici su misura e tele fotografiche incorniciate" loading="lazy" width="1408" height="768" />
+              <span class="bento-tag">ARREDO &amp; CORNICI</span>
+            </div>
+            <div class="bento-body">
+              <div>
+                <span class="bento-index">05 · GRANDI FORMATI</span>
+                <h3>Poster, Gigantografie, Quadri, Tele &amp; Cornici</h3>
+                <p>
+                  Trasformiamo gli scatti più belli in poster, gigantografie ad alta nitidezza, quadri su tela intelaiata e cornici scelte dal vivo nel nostro laboratorio.
+                </p>
+              </div>
+              <div class="bento-foot">
+                <span>Finiture su misura</span>
+                <button type="button" class="text-action" data-select-service="Poster, Tele & Cornici su misura">Configura formato →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="bento-card bento-card--banner" data-category="stampa">
+            <div class="bento-banner-copy">
+              <span class="bento-index">06 · IDEE REGALO &amp; GRAFICA</span>
+              <h3>Fotolibri, Calendari, Fotoregali &amp; Biglietti da Visita</h3>
+              <p>
+                Impaginazione guidata per fotolibri rilegati, calendari personalizzati, gadget fotografici da regalare, oltre a biglietti da visita e materiale pubblicitario pronto per la stampa.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary" data-select-service="Fotolibri, Calendari & Fotoregali">
+              <span>Configura il tuo progetto</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 2D Before/After Restoration Showcase -->
+    <section class="dark-band" id="restauro">
+      <div class="container restore-grid">
+        <div class="restore-stage">
+          <div class="ba-frame" id="ba-container">
+            <!-- After Layer (Base) -->
+            <img
+              src="assets/restauro_dopo.jpg"
+              alt="Fotografia di famiglia del 1950 restaurata in laboratorio, nitida e bilanciata"
+              class="ba-img ba-img--after"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+
+            <!-- Before Layer clipped smoothly with CSS clip-path -->
+            <img
+              src="assets/restauro_prima.jpg"
+              alt="Originale rovinato della stessa fotografia d'epoca con pieghe, graffi e ingiallimento"
+              class="ba-img ba-img--before"
+              id="ba-before-img"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+
+            <span class="ba-pill ba-pill--left">PRIMA · ORIGINALE ROVINATO</span>
+            <span class="ba-pill ba-pill--right">DOPO · RESTAURO STUDIO</span>
+
+            <div class="ba-divider" id="ba-divider" aria-hidden="true">
+              <div class="ba-handle">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
+                </svg>
+              </div>
+            </div>
+
+            <input
+              type="range"
+              min="4"
+              max="96"
+              value="52"
+              id="ba-slider"
+              class="ba-range"
+              aria-label="Trascina per confrontare la fotografia originale con il restauro"
+            />
+          </div>
+          <p class="ba-hint">Trascina il cursore ambra o usa le frecce della tastiera per ispezionare ogni dettaglio</p>
+        </div>
+
+        <div class="restore-copy">
+          <span class="section-kicker">02 / RESTAURO ARTIGIANALE</span>
+          <h2 class="section-title">Ridiamo nitidezza alle fotografie di famiglia.</h2>
+          <p class="section-lead">
+            Ogni fotografia antica passa attraverso una scansione ad alta risoluzione senza alcun rischio per il supporto cartaceo originale: ricostruiamo pieghe, strappi, graffi e aloni preservando volti ed espressioni autentiche.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Scansione protetta dell'originale in Via Carlo Romanò 46</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Rimozione manuale di crepe, macchie d'umidità e graffi</span>
+            </li>
+            <li>
+              <span class="check-badge" aria-hidden="true">✓</span>
+              <span>Ristampa su carta fotografica opaca, lucida o cotone archivio</span>
+            </li>
+          </ul>
+
+          <div class="restore-actions">
+            <button type="button" class="btn btn-primary" data-select-service="Fotoritocco & Restauro Foto d'Epoca">
+              <span>Valuta il tuo restauro</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <button type="button" class="btn btn-outline" id="ba-toggle-btn">
+              <span>Alterna Prima / Dopo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick-Quote Configurator -->
+    <section class="surface-band" id="preventivo">
+      <div class="container">
+        <div class="quote-header">
+          <span class="section-kicker">03 / RICHIESTA VELOCE DA TELEFONO O PC</span>
+          <h2 class="section-title">Configura la tua richiesta in 10 secondi</h2>
+          <p class="section-lead">Seleziona cosa ti serve: prepariamo subito il messaggio pronto da inviare su WhatsApp o via Email a Claudio.</p>
+        </div>
+
+        <div class="quote-grid">
+          <div class="quote-builder">
+            <div class="quote-step">
+              <span class="step-label">1. SCEGLI IL SERVIZIO</span>
+              <div class="chip-group" id="quote-service-pills">
+                <button type="button" class="choice-chip is-selected" data-value="Stampa Foto / PhotoSì">Stampa Foto / PhotoSì</button>
+                <button type="button" class="choice-chip" data-value="Fototessera Certificata">Fototessera Certificata</button>
+                <button type="button" class="choice-chip" data-value="Fotoritocco & Restauro Foto d'Epoca">Fotoritocco &amp; Restauro</button>
+                <button type="button" class="choice-chip" data-value="Ritratto & Servizi Fotografici">Ritratto &amp; Servizi</button>
+                <button type="button" class="choice-chip" data-value="Poster, Tele & Cornici su misura">Poster, Tele &amp; Cornici</button>
+                <button type="button" class="choice-chip" data-value="Fotolibri, Calendari & Fotoregali">Fotolibri &amp; Fotoregali</button>
+              </div>
+            </div>
+
+            <div class="quote-step">
+              <span class="step-label">2. TEMPISTICA DESIDERATA</span>
+              <div class="chip-group" id="quote-urgency-pills">
+                <button type="button" class="choice-chip is-selected" data-value="Ritiro in giornata">Ritiro in giornata</button>
+                <button type="button" class="choice-chip" data-value="Entro 2-3 giorni">Entro 2-3 giorni</button>
+                <button type="button" class="choice-chip" data-value="Solo preventivo / Consulenza">Solo preventivo / Consulenza</button>
+              </div>
+            </div>
+
+            <div class="quote-step">
+              <span class="step-label">3. DETTAGLIO O FORMATO (FACOLTATIVO)</span>
+              <div class="chip-group chip-group--small" id="quote-detail-pills">
+                <button type="button" class="detail-chip" data-detail="Formati 10x15 / 13x18">10×15 / 13×18</button>
+                <button type="button" class="detail-chip" data-detail="Ingrandimento / Tela">Ingrandimento / Tela</button>
+                <button type="button" class="detail-chip" data-detail="Foto documento CIE/Passaporto">Documento CIE / Passaporto</button>
+                <button type="button" class="detail-chip" data-detail="Ordine PhotoSì in negozio">Ritiro PhotoSì</button>
+              </div>
+              <textarea
+                id="quote-notes"
+                rows="3"
+                placeholder="Es. 25 stampe 13x18 opache da smartphone, oppure restauro foto di famiglia..."
+                aria-label="Note aggiuntive per la richiesta"
+              ></textarea>
+            </div>
+          </div>
+
+          <aside class="quote-ticket" aria-label="Riepilogo richiesta in tempo reale">
+            <div class="ticket-head">
+              <span>RIEPILOGO PRONTO</span>
+              <span>CIAK FOTO · CESATE</span>
+            </div>
+
+            <dl class="ticket-fields">
+              <div>
+                <dt>SERVIZIO</dt>
+                <dd id="summary-service">Stampa Foto / PhotoSì</dd>
+              </div>
+              <div>
+                <dt>TEMPISTICA</dt>
+                <dd id="summary-urgency">Ritiro in giornata</dd>
+              </div>
+              <div>
+                <dt>NOTE &amp; FORMATO</dt>
+                <dd id="summary-notes" class="is-muted">Nessuna nota aggiuntiva</dd>
+              </div>
+            </dl>
+
+            <div class="ticket-actions">
+              <a
+                href="https://wa.me/393887928487"
+                target="_blank"
+                rel="noopener"
+                id="quote-wa-link"
+                class="btn btn-primary btn-full"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Invia su WhatsApp (+39 388 792 8487)</span>
+              </a>
+
+              <div class="ticket-secondary-row">
+                <a href="mailto:info@ciakfoto.com" id="quote-mail-link" class="btn btn-outline">
+                  <span>Invia Email</span>
+                </a>
+                <button type="button" id="copy-quote-btn" class="btn btn-ghost">
+                  <span>Copia testo</span>
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Gallery + Lightbox -->
+    <section class="dark-band" id="galleria">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">04 / UNO SGUARDO IN BOTTEGA</span>
+            <h2 class="section-title">Laboratorio, Camera Oscura &amp; Cornici</h2>
+          </div>
+          <p class="gallery-submono">CLICCA UNA FOTO PER INGRANDIRLA</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-card" tabindex="0" role="button" data-index="0" aria-label="Apri anteprima: Stampe B&N in camera oscura">
+            <div class="gallery-thumb">
+              <img src="assets/camera_oscura.jpg" alt="Stampe fotografiche in bianco e nero appese ad asciugare in camera oscura" loading="lazy" width="1408" height="768" />
+            </div>
+            <figcaption>
+              <span>Camera oscura &amp; sviluppi</span>
+              <span class="exif">50mm · f/2.8</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" role="button" data-index="1" aria-label="Apri anteprima: Verifica colore con lentino">
+            <div class="gallery-thumb">
+              <img src="assets/stampa_fineart.jpg" alt="Controllo nitidezza di stampe fine-art con lentino ottico e guanti in cotone" loading="lazy" width="1200" height="896" />
+            </div>
+            <figcaption>
+              <span>Controllo colore &amp; carta cotone</span>
+              <span class="exif">35mm · f/4.0</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" role="button" data-index="2" aria-label="Apri anteprima: Banco cornici artigianali">
+            <div class="gallery-thumb">
+              <img src="assets/cornici_tele.jpg" alt="Laboratorio artigianale di cornici in legno e quadri esposti a parete" loading="lazy" width="1408" height="768" />
+            </div>
+            <figcaption>
+              <span>Cornici &amp; tele su misura</span>
+              <span class="exif">28mm · f/5.6</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" role="button" data-index="3" aria-label="Apri anteprima: Banco medio formato e pellicole">
+            <div class="gallery-thumb">
+              <img src="assets/laboratorio_stampa.jpg" alt="Banco ottico medio formato, esposimetro e provini sul tavolo del laboratorio" loading="lazy" width="1408" height="768" />
+            </div>
+            <figcaption>
+              <span>Medio formato &amp; provini</span>
+              <span class="exif">80mm · f/2.8</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours, Interactive OpenStreetMap & Direct Contacts -->
+    <section class="surface-band" id="contatti">
+      <div class="container contacts-grid">
+        <div class="hours-card">
+          <div>
+            <span class="section-kicker">05 / ORARI &amp; CONTATTI DIRETTI</span>
+            <h2 class="section-title">Vieni a trovarci a Cesate</h2>
+            <p class="address-line">Via Carlo Romanò 46, 20031 Cesate (MI) · Ciak Foto di Claudio Sirna</p>
+
+            <div class="hours-table" id="hours-table">
+              <div class="hours-row" data-days="1">
+                <span class="day-name">Lunedì</span>
+                <span class="day-time">15:00 – 19:30</span>
+              </div>
+              <div class="hours-row" data-days="2,3,4,5,6">
+                <span class="day-name">Martedì – Sabato</span>
+                <span class="day-time">09:00 – 12:30 / 15:00 – 19:30</span>
+              </div>
+              <div class="hours-row" data-days="0">
+                <span class="day-name">Domenica</span>
+                <span class="day-time day-time--closed">Chiuso</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="direct-links-grid">
+            <a href="tel:+39029941574" class="contact-tile">
+              <span class="contact-kicker">TELEFONO FISSO</span>
+              <strong>02 9941574</strong>
+            </a>
+            <a href="https://wa.me/393887928487" target="_blank" rel="noopener" class="contact-tile">
+              <span class="contact-kicker">WHATSAPP / CELLULARE</span>
+              <strong>+39 388 792 8487</strong>
+            </a>
+            <a href="mailto:info@ciakfoto.com" class="contact-tile">
+              <span class="contact-kicker">EMAIL UFFICIALE</span>
+              <strong>info@ciakfoto.com</strong>
+            </a>
+            <a href="https://www.facebook.com/people/Ciak-Foto/100063678765677/" target="_blank" rel="noopener" class="contact-tile">
+              <span class="contact-kicker">PAGINA SOCIAL</span>
+              <strong>Facebook Ciak Foto →</strong>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-frame-wrap">
+            <iframe
+              title="Mappa interattiva di Ciak Foto in Via Carlo Romanò 46, Cesate"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=9.0737%2C45.5924%2C9.0818%2C45.5978&amp;layer=mapnik&amp;marker=45.5950958%2C9.0777649"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="map-overlay-bar">
+            <div>
+              <strong>Ciak Foto — Cesate</strong>
+              <span>Via Carlo Romanò 46 · 20031 Cesate (MI)</span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Via+Carlo+Roman%C3%B2+46+20031+Cesate+MI"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary btn-sm"
+            >
+              Apri Mappa
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-name">Ciak Foto</span>
+        <p class="footer-copy">© 2026 Ciak Foto di Claudio Sirna · Via Carlo Romanò 46, Cesate (MI).</p>
+      </div>
+      <nav class="footer-nav" aria-label="Collegamenti footer">
+        <a href="#servizi">Servizi</a>
+        <a href="#restauro">Restauro</a>
+        <a href="#preventivo">Preventivo</a>
+        <a href="#galleria">Galleria</a>
+        <a href="#contatti">Orari &amp; Mappa</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Thumb Bar (<= 768px) -->
+  <nav class="mobile-dock" aria-label="Azioni rapide da smartphone">
+    <a href="tel:+39029941574" class="dock-btn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Chiama</span>
+    </a>
+    <a href="https://wa.me/393887928487" target="_blank" rel="noopener" class="dock-btn dock-btn--primary">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Carlo+Roman%C3%B2+46+20031+Cesate+MI" target="_blank" rel="noopener" class="dock-btn">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+      </svg>
+      <span>Mappa</span>
+    </a>
+  </nav>
+
+  <!-- Gallery Interactive 2D Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-panel">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="lightbox-title"></span>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-btn" id="lb-zoom" aria-label="Attiva o disattiva zoom">Zoom</button>
+          <button type="button" class="lb-btn" id="lb-prev" aria-label="Foto precedente">←</button>
+          <button type="button" class="lb-btn" id="lb-next" aria-label="Foto successiva">→</button>
+          <button type="button" class="lb-btn lb-btn--close" id="lb-close" aria-label="Chiudi galleria">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightbox-img" />
+      </div>
+    </div>
+  </div>
+
+  <!-- GSAP 3 + ScrollTrigger + Lenis Smooth Scroll (deferred, with safe progressive enhancement) -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
